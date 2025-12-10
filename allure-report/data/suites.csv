@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","390","Deve exibir a página de login corretamente","Testes de Responsividade","2025-12-10","passed","2025-12-10","","Testando em mobile (375x667)","",""
+"","5206","CT03 - Deve lidar com múltiplas tentativas de login","","2025-12-10","passed","2025-12-10","","Testes de Segurança e Sessão","",""
+"","1122","CT04 - Deve mostrar erro para usuário bloqueado","","2025-12-10","passed","2025-12-10","","Testes de Segurança e Sessão","",""
+"","3125","CT02 - Deve manter sessão ativa durante navegação","","2025-12-10","passed","2025-12-10","","Testes de Segurança e Sessão","",""
+"","1854","Deve permitir login e navegação","Testes de Responsividade","2025-12-10","passed","2025-12-10","","Testando em mobile (375x667)","",""
+"","5968","CT01 - Deve invalidar sessão após limpeza de storage","","2025-12-10","passed","2025-12-10","","Testes de Segurança e Sessão","",""
+"","10343","Deve manter funcionalidade básica em todas as resoluções","","2025-12-10","passed","2025-12-10","","Testes de Responsividade","",""

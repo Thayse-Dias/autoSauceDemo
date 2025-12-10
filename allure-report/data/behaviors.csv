@@ -1,0 +1,5 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"0","Testes de Responsividade","0","Compatibilidade Multi-dispositivo","1","0","Validação de elementos de login","0"
+"0","Testes de Segurança","0","Gerenciamento de Sessão","4","0","Limpeza de dados antes de cada teste","0"
+"0","Testes de Responsividade","0","Compatibilidade Multi-dispositivo","1","0","Fluxo completo de login e logout","0"
+"0","Testes de Responsividade","0","Compatibilidade Multi-dispositivo","1","0","Validação cross-browser","0"

@@ -1,0 +1,7 @@
+# Crie um .gitignore básico
+echo "node_modules/" > .gitignore
+echo "allure-results/" >> .gitignore
+echo "allure-report/" >> .gitignore
+echo "cypress/screenshots/" >> .gitignore
+echo "cypress/videos/" >> .gitignore
+echo ".env" >> .gitignore
